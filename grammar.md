@@ -45,7 +45,7 @@ Buttons are 40px tall by default, 44 large, 32 small, padded 16px to 20px horizo
 
 ## 5. Edges say what they mean
 
-- A **border** (1px, `line`) is a boundary at rest: a field, a table cell, a card that is an object.
+- A **border** (1px, `line`) is a boundary at rest: a table cell, a card that is an object. A field or any control whose edge must be perceived uses `line-input`, which reaches 3:1 on paper.
 - A **shadow** is height. Only things that float get one: menus, dialogs, toasts, a dragged item. Two layers, soft, tinted with ink not black.
 - A **fill** (`surface-2`) is a quiet grouping with no boundary: a code block, an aside, a form section.
 - Never a border and a shadow on the same element. Never a shadow on a card at rest. Never a hover shadow.

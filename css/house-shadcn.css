@@ -1,5 +1,5 @@
 /*
- * house-shadcn.css (house 1.0.0): maps house tokens onto shadcn/ui for a Tailwind v4 project.
+ * house-shadcn.css (house 1.0.1): maps house tokens onto shadcn/ui for a Tailwind v4 project.
  * Import order in src/index.css:
  *   @import "tailwindcss";
  *   @import "./styles/palette.css";   (a palettes/<name>.css copy)
@@ -26,7 +26,7 @@
   --destructive: var(--house-danger);
   --destructive-foreground: var(--house-paper);
   --border: var(--house-line);
-  --input: var(--house-line-strong);
+  --input: var(--house-line-input);
   --ring: var(--house-focus);
   --chart-1: var(--house-hue);
   --chart-2: var(--house-ink-3);
@@ -90,6 +90,7 @@
   --color-faint: var(--house-faint);
   --color-line: var(--house-line);
   --color-line-strong: var(--house-line-strong);
+  --color-line-input: var(--house-line-input);
   --color-hue: var(--house-hue);
   --color-hue-hover: var(--house-hue-hover);
   --color-hue-deep: var(--house-hue-deep);

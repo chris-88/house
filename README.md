@@ -2,7 +2,7 @@
 
 The house design system for Chris Quinn's web surfaces. It is a **grammar**, not a theme: a fixed set of rules for type, space, shape, edges, colour use, motion and copy that every site follows, plus one palette per identity that sits inside those rules.
 
-Version: **1.0.0** (see `CHANGELOG.md`). Consumers copy the files they need and write the version into the header comment of the copy, so drift is visible.
+Version: **1.0.1** (see `CHANGELOG.md`). Consumers copy the files they need and write the version into the header comment of the copy, so drift is visible.
 
 ## What is in here
 

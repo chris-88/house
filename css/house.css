@@ -1,5 +1,5 @@
 /*
- * house.css (house 1.0.0): the grammar as tokens and a small base.
+ * house.css (house 1.0.1): the grammar as tokens and a small base.
  * Palette-agnostic: reads --house-* colour tokens from a palette file imported before it.
  * Sections: 1 type, 2 space and measure, 3 shape, 4 edges, 5 motion, 6 base, 7 utilities.
  */
@@ -82,6 +82,7 @@
 :root {
   --house-border: 1px solid var(--house-line);
   --house-border-strong: 1px solid var(--house-line-strong);
+  --house-border-input: 1px solid var(--house-line-input); /* fields: must reach 3:1 on paper */
   /* Shadows are height. Only floating things (menus, dialogs, toasts, dragged items) take one. */
   --house-shadow-float:
     0 1px 2px rgb(var(--house-shadow-ink) / 0.08), 0 8px 24px rgb(var(--house-shadow-ink) / 0.1);
